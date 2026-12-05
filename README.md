@@ -159,11 +159,15 @@ Measured time takes priority. If a longer range is unavailable, the labeled esti
 
 <!--START_SECTION:waka-last_7_days-->
 
-**7m** tracked · through Dec 02, 2026
+**21h 56m** tracked · through Dec 04, 2026
 
 | Language | Time | Share |
 | :--- | ---: | :--- |
-| C++ | `7m` | `██████████ 100.0%` |
+| TypeScript | `12h 11m` | `██████░░░░ 55.5%` |
+| C++ | `4h 19m` | `██░░░░░░░░ 19.7%` |
+| Markdown | `1h 51m` | `█░░░░░░░░░ 8.4%` |
+| Dart | `1h 42m` | `█░░░░░░░░░ 7.8%` |
+| Python | `1h 09m` | `█░░░░░░░░░ 5.3%` |
 
 <!--END_SECTION:waka-last_7_days-->
 
@@ -175,15 +179,15 @@ Measured time takes priority. If a longer range is unavailable, the labeled esti
 
 <!--START_SECTION:waka-last_30_days-->
 
-**28h 18m** tracked · through Dec 01, 2026
+**32h 29m** tracked · through Dec 03, 2026
 
 | Language | Time | Share |
 | :--- | ---: | :--- |
-| TypeScript | `10h 11m` | `████░░░░░░ 36.0%` |
-| Markdown | `4h 49m` | `██░░░░░░░░ 17.0%` |
-| Python | `2h 44m` | `█░░░░░░░░░ 9.7%` |
-| CSS | `2h 25m` | `█░░░░░░░░░ 8.6%` |
-| JavaScript | `1h 51m` | `█░░░░░░░░░ 6.6%` |
+| TypeScript | `12h 56m` | `████░░░░░░ 39.8%` |
+| Markdown | `6h 14m` | `██░░░░░░░░ 19.2%` |
+| Python | `2h 44m` | `█░░░░░░░░░ 8.4%` |
+| CSS | `2h 25m` | `█░░░░░░░░░ 7.5%` |
+| JavaScript | `1h 51m` | `█░░░░░░░░░ 5.7%` |
 
 <!--END_SECTION:waka-last_30_days-->
 
@@ -195,15 +199,15 @@ Measured time takes priority. If a longer range is unavailable, the labeled esti
 
 <!--START_SECTION:waka-last_year-->
 
-**105h 34m** tracked · through Dec 02, 2026
+**113h 46m** tracked · through Dec 04, 2026
 
 | Language | Time | Share |
 | :--- | ---: | :--- |
-| TypeScript | `36h 20m` | `███░░░░░░░ 34.4%` |
-| JavaScript | `22h 12m` | `██░░░░░░░░ 21.0%` |
-| Markdown | `14h 29m` | `█░░░░░░░░░ 13.7%` |
-| C++ | `9h 09m` | `█░░░░░░░░░ 8.7%` |
-| CSS | `4h 11m` | `░░░░░░░░░░ 4.0%` |
+| TypeScript | `38h 34m` | `███░░░░░░░ 33.9%` |
+| JavaScript | `22h 12m` | `██░░░░░░░░ 19.5%` |
+| Markdown | `15h 43m` | `█░░░░░░░░░ 13.8%` |
+| C++ | `13h 28m` | `█░░░░░░░░░ 11.8%` |
+| CSS | `4h 11m` | `░░░░░░░░░░ 3.7%` |
 
 <!--END_SECTION:waka-last_year-->
 
