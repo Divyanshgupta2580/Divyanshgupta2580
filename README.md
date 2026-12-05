@@ -159,15 +159,15 @@ Measured time takes priority. If a longer range is unavailable, the labeled esti
 
 <!--START_SECTION:waka-last_7_days-->
 
-**21h 56m** tracked · through Dec 04, 2026
+**16h 58m** tracked · through Dec 05, 2026
 
 | Language | Time | Share |
 | :--- | ---: | :--- |
-| TypeScript | `12h 11m` | `██████░░░░ 55.5%` |
-| C++ | `4h 19m` | `██░░░░░░░░ 19.7%` |
-| Markdown | `1h 51m` | `█░░░░░░░░░ 8.4%` |
-| Dart | `1h 42m` | `█░░░░░░░░░ 7.8%` |
-| Python | `1h 09m` | `█░░░░░░░░░ 5.3%` |
+| TypeScript | `7h 14m` | `████░░░░░░ 42.7%` |
+| C++ | `4h 19m` | `███░░░░░░░ 25.5%` |
+| Markdown | `1h 51m` | `█░░░░░░░░░ 10.9%` |
+| Dart | `1h 42m` | `█░░░░░░░░░ 10.0%` |
+| Python | `1h 09m` | `█░░░░░░░░░ 6.8%` |
 
 <!--END_SECTION:waka-last_7_days-->
 
@@ -179,15 +179,15 @@ Measured time takes priority. If a longer range is unavailable, the labeled esti
 
 <!--START_SECTION:waka-last_30_days-->
 
-**32h 29m** tracked · through Dec 03, 2026
+**37h 23m** tracked · through Dec 04, 2026
 
 | Language | Time | Share |
 | :--- | ---: | :--- |
-| TypeScript | `12h 56m` | `████░░░░░░ 39.8%` |
-| Markdown | `6h 14m` | `██░░░░░░░░ 19.2%` |
-| Python | `2h 44m` | `█░░░░░░░░░ 8.4%` |
-| CSS | `2h 25m` | `█░░░░░░░░░ 7.5%` |
-| JavaScript | `1h 51m` | `█░░░░░░░░░ 5.7%` |
+| TypeScript | `13h 07m` | `████░░░░░░ 35.1%` |
+| Markdown | `6h 14m` | `██░░░░░░░░ 16.7%` |
+| C++ | `5h 24m` | `█░░░░░░░░░ 14.5%` |
+| Python | `2h 44m` | `█░░░░░░░░░ 7.3%` |
+| CSS | `2h 25m` | `█░░░░░░░░░ 6.5%` |
 
 <!--END_SECTION:waka-last_30_days-->
 
@@ -199,7 +199,7 @@ Measured time takes priority. If a longer range is unavailable, the labeled esti
 
 <!--START_SECTION:waka-last_year-->
 
-**113h 46m** tracked · through Dec 04, 2026
+**113h 46m** tracked · through Dec 05, 2026
 
 | Language | Time | Share |
 | :--- | ---: | :--- |
