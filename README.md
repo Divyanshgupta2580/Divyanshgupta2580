@@ -159,7 +159,7 @@ Measured time takes priority. If a longer range is unavailable, the labeled esti
 
 <!--START_SECTION:waka-last_7_days-->
 
-_No language activity recorded through Dec 13, 2026._
+_No language activity recorded through Dec 14, 2026._
 
 <!--END_SECTION:waka-last_7_days-->
 
@@ -171,7 +171,7 @@ _No language activity recorded through Dec 13, 2026._
 
 <!--START_SECTION:waka-last_30_days-->
 
-**37h 23m** tracked · through Dec 12, 2026
+**37h 23m** tracked · through Dec 13, 2026
 
 | Language | Time | Share |
 | :--- | ---: | :--- |
@@ -191,7 +191,7 @@ _No language activity recorded through Dec 13, 2026._
 
 <!--START_SECTION:waka-last_year-->
 
-**113h 46m** tracked · through Dec 13, 2026
+**113h 46m** tracked · through Dec 14, 2026
 
 | Language | Time | Share |
 | :--- | ---: | :--- |
