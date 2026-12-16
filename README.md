@@ -159,7 +159,7 @@ Measured time takes priority. If a longer range is unavailable, the labeled esti
 
 <!--START_SECTION:waka-last_7_days-->
 
-_No language activity recorded through Dec 14, 2026._
+_No language activity recorded through Dec 15, 2026._
 
 <!--END_SECTION:waka-last_7_days-->
 
@@ -171,15 +171,15 @@ _No language activity recorded through Dec 14, 2026._
 
 <!--START_SECTION:waka-last_30_days-->
 
-**37h 23m** tracked · through Dec 13, 2026
+**37h 02m** tracked · through Dec 14, 2026
 
 | Language | Time | Share |
 | :--- | ---: | :--- |
-| TypeScript | `13h 07m` | `████░░░░░░ 35.1%` |
-| Markdown | `6h 14m` | `██░░░░░░░░ 16.7%` |
-| C++ | `5h 24m` | `█░░░░░░░░░ 14.5%` |
-| Python | `2h 44m` | `█░░░░░░░░░ 7.3%` |
-| CSS | `2h 25m` | `█░░░░░░░░░ 6.5%` |
+| TypeScript | `13h 03m` | `████░░░░░░ 35.3%` |
+| Markdown | `5h 57m` | `██░░░░░░░░ 16.1%` |
+| C++ | `5h 24m` | `█░░░░░░░░░ 14.6%` |
+| Python | `2h 44m` | `█░░░░░░░░░ 7.4%` |
+| CSS | `2h 25m` | `█░░░░░░░░░ 6.6%` |
 
 <!--END_SECTION:waka-last_30_days-->
 
@@ -191,7 +191,7 @@ _No language activity recorded through Dec 14, 2026._
 
 <!--START_SECTION:waka-last_year-->
 
-**113h 46m** tracked · through Dec 14, 2026
+**113h 46m** tracked · through Dec 15, 2026
 
 | Language | Time | Share |
 | :--- | ---: | :--- |
