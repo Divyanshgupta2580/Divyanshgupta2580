@@ -159,7 +159,15 @@ Measured time takes priority. If a longer range is unavailable, the labeled esti
 
 <!--START_SECTION:waka-last_7_days-->
 
-_No language activity recorded through Dec 15, 2026._
+**7h 27m** tracked · through Dec 16, 2026
+
+| Language | Time | Share |
+| :--- | ---: | :--- |
+| TypeScript | `3h 31m` | `█████░░░░░ 47.3%` |
+| YAML | `1h 33m` | `██░░░░░░░░ 21.0%` |
+| SQL | `51m` | `█░░░░░░░░░ 11.5%` |
+| Python | `44m` | `█░░░░░░░░░ 9.9%` |
+| Markdown | `40m` | `█░░░░░░░░░ 9.0%` |
 
 <!--END_SECTION:waka-last_7_days-->
 
@@ -171,15 +179,15 @@ _No language activity recorded through Dec 15, 2026._
 
 <!--START_SECTION:waka-last_30_days-->
 
-**37h 02m** tracked · through Dec 14, 2026
+**55h 04m** tracked · through Dec 16, 2026
 
 | Language | Time | Share |
 | :--- | ---: | :--- |
-| TypeScript | `13h 03m` | `████░░░░░░ 35.3%` |
-| Markdown | `5h 57m` | `██░░░░░░░░ 16.1%` |
-| C++ | `5h 24m` | `█░░░░░░░░░ 14.6%` |
-| Python | `2h 44m` | `█░░░░░░░░░ 7.4%` |
-| CSS | `2h 25m` | `█░░░░░░░░░ 6.6%` |
+| TypeScript | `23h 26m` | `████░░░░░░ 42.6%` |
+| Markdown | `7h 41m` | `█░░░░░░░░░ 14.0%` |
+| C++ | `5h 36m` | `█░░░░░░░░░ 10.2%` |
+| Python | `5h 03m` | `█░░░░░░░░░ 9.2%` |
+| YAML | `2h 52m` | `█░░░░░░░░░ 5.2%` |
 
 <!--END_SECTION:waka-last_30_days-->
 
@@ -191,7 +199,7 @@ _No language activity recorded through Dec 15, 2026._
 
 <!--START_SECTION:waka-last_year-->
 
-**113h 46m** tracked · through Dec 15, 2026
+**113h 46m** tracked · through Dec 16, 2026
 
 | Language | Time | Share |
 | :--- | ---: | :--- |
