@@ -159,15 +159,15 @@ Measured time takes priority. If a longer range is unavailable, the labeled esti
 
 <!--START_SECTION:waka-last_7_days-->
 
-**7h 27m** tracked · through Dec 17, 2026
+**8h 13m** tracked · through Dec 18, 2026
 
 | Language | Time | Share |
 | :--- | ---: | :--- |
-| TypeScript | `3h 31m` | `█████░░░░░ 47.3%` |
-| YAML | `1h 33m` | `██░░░░░░░░ 21.0%` |
-| SQL | `51m` | `█░░░░░░░░░ 11.5%` |
-| Python | `44m` | `█░░░░░░░░░ 9.9%` |
-| Markdown | `40m` | `█░░░░░░░░░ 9.0%` |
+| TypeScript | `3h 31m` | `████░░░░░░ 42.9%` |
+| YAML | `1h 33m` | `██░░░░░░░░ 19.0%` |
+| SQL | `51m` | `█░░░░░░░░░ 10.4%` |
+| Python | `44m` | `█░░░░░░░░░ 9.0%` |
+| Markdown | `43m` | `█░░░░░░░░░ 8.9%` |
 
 <!--END_SECTION:waka-last_7_days-->
 
@@ -179,14 +179,14 @@ Measured time takes priority. If a longer range is unavailable, the labeled esti
 
 <!--START_SECTION:waka-last_30_days-->
 
-**55h 04m** tracked · through Dec 17, 2026
+**55h 50m** tracked · through Dec 18, 2026
 
 | Language | Time | Share |
 | :--- | ---: | :--- |
-| TypeScript | `23h 26m` | `████░░░░░░ 42.6%` |
-| Markdown | `7h 41m` | `█░░░░░░░░░ 14.0%` |
-| C++ | `5h 36m` | `█░░░░░░░░░ 10.2%` |
-| Python | `5h 03m` | `█░░░░░░░░░ 9.2%` |
+| TypeScript | `23h 26m` | `████░░░░░░ 42.0%` |
+| Markdown | `7h 45m` | `█░░░░░░░░░ 13.9%` |
+| C++ | `5h 36m` | `█░░░░░░░░░ 10.0%` |
+| Python | `5h 03m` | `█░░░░░░░░░ 9.1%` |
 | YAML | `2h 52m` | `█░░░░░░░░░ 5.2%` |
 
 <!--END_SECTION:waka-last_30_days-->
@@ -199,13 +199,13 @@ Measured time takes priority. If a longer range is unavailable, the labeled esti
 
 <!--START_SECTION:waka-last_year-->
 
-**113h 46m** tracked · through Dec 17, 2026
+**114h 32m** tracked · through Dec 18, 2026
 
 | Language | Time | Share |
 | :--- | ---: | :--- |
-| TypeScript | `38h 34m` | `███░░░░░░░ 33.9%` |
-| JavaScript | `22h 12m` | `██░░░░░░░░ 19.5%` |
-| Markdown | `15h 43m` | `█░░░░░░░░░ 13.8%` |
+| TypeScript | `38h 34m` | `███░░░░░░░ 33.7%` |
+| JavaScript | `22h 55m` | `██░░░░░░░░ 20.0%` |
+| Markdown | `15h 47m` | `█░░░░░░░░░ 13.8%` |
 | C++ | `13h 28m` | `█░░░░░░░░░ 11.8%` |
 | CSS | `4h 11m` | `░░░░░░░░░░ 3.7%` |
 
