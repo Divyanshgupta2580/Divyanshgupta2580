@@ -159,7 +159,7 @@ Measured time takes priority. If a longer range is unavailable, the labeled esti
 
 <!--START_SECTION:waka-last_7_days-->
 
-**58m** tracked · through Dec 21, 2026
+**58m** tracked · through Dec 22, 2026
 
 | Language | Time | Share |
 | :--- | ---: | :--- |
@@ -176,14 +176,14 @@ Measured time takes priority. If a longer range is unavailable, the labeled esti
 
 <!--START_SECTION:waka-last_30_days-->
 
-**50h 24m** tracked · through Dec 20, 2026
+**49h 53m** tracked · through Dec 21, 2026
 
 | Language | Time | Share |
 | :--- | ---: | :--- |
-| TypeScript | `23h 26m` | `█████░░░░░ 46.5%` |
-| Markdown | `6h 00m` | `█░░░░░░░░░ 11.9%` |
-| C++ | `5h 36m` | `█░░░░░░░░░ 11.1%` |
-| Python | `4h 53m` | `█░░░░░░░░░ 9.7%` |
+| TypeScript | `23h 26m` | `█████░░░░░ 47.0%` |
+| C++ | `5h 36m` | `█░░░░░░░░░ 11.2%` |
+| Markdown | `5h 34m` | `█░░░░░░░░░ 11.2%` |
+| Python | `4h 53m` | `█░░░░░░░░░ 9.8%` |
 | CSS | `2h 11m` | `░░░░░░░░░░ 4.4%` |
 
 <!--END_SECTION:waka-last_30_days-->
@@ -196,7 +196,7 @@ Measured time takes priority. If a longer range is unavailable, the labeled esti
 
 <!--START_SECTION:waka-last_year-->
 
-**114h 44m** tracked · through Dec 21, 2026
+**114h 44m** tracked · through Dec 22, 2026
 
 | Language | Time | Share |
 | :--- | ---: | :--- |
