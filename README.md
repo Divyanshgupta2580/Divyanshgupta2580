@@ -175,15 +175,15 @@ Measured time takes priority. If a longer range is unavailable, the labeled esti
 
 <!--START_SECTION:waka-last_30_days-->
 
-**37h 22m** tracked · through Dec 24, 2026
+**34h 28m** tracked · through Dec 25, 2026
 
 | Language | Time | Share |
 | :--- | ---: | :--- |
-| TypeScript | `17h 57m` | `█████░░░░░ 48.1%` |
-| C++ | `5h 36m` | `█░░░░░░░░░ 15.0%` |
-| Markdown | `4h 32m` | `█░░░░░░░░░ 12.2%` |
-| Python | `2h 59m` | `█░░░░░░░░░ 8.0%` |
-| Dart | `1h 45m` | `░░░░░░░░░░ 4.7%` |
+| TypeScript | `17h 46m` | `█████░░░░░ 51.6%` |
+| Markdown | `4h 32m` | `█░░░░░░░░░ 13.2%` |
+| C++ | `4h 30m` | `█░░░░░░░░░ 13.1%` |
+| Python | `1h 53m` | `█░░░░░░░░░ 5.5%` |
+| Dart | `1h 45m` | `█░░░░░░░░░ 5.1%` |
 
 <!--END_SECTION:waka-last_30_days-->
 
