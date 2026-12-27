@@ -159,11 +159,7 @@ Measured time takes priority. If a longer range is unavailable, the labeled esti
 
 <!--START_SECTION:waka-last_7_days-->
 
-**12m** tracked · through Dec 25, 2026
-
-| Language | Time | Share |
-| :--- | ---: | :--- |
-| Markdown | `12m` | `██████████ 100.0%` |
+_No language activity recorded through Dec 26, 2026._
 
 <!--END_SECTION:waka-last_7_days-->
 
@@ -175,7 +171,7 @@ Measured time takes priority. If a longer range is unavailable, the labeled esti
 
 <!--START_SECTION:waka-last_30_days-->
 
-**34h 28m** tracked · through Dec 25, 2026
+**34h 28m** tracked · through Dec 26, 2026
 
 | Language | Time | Share |
 | :--- | ---: | :--- |
@@ -195,7 +191,7 @@ Measured time takes priority. If a longer range is unavailable, the labeled esti
 
 <!--START_SECTION:waka-last_year-->
 
-**114h 44m** tracked · through Dec 25, 2026
+**114h 44m** tracked · through Dec 26, 2026
 
 | Language | Time | Share |
 | :--- | ---: | :--- |
